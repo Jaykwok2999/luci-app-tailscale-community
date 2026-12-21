@@ -22,8 +22,8 @@
 </p>
 
 <p align="center">
-  <a href="README.CN.md"><img src="https://img.shields.io/badge/简体中文-brightgreen.svg" alt="简体中文"></a>
   <a href="README.md"><img src="https://img.shields.io/badge/English-blue.svg" alt="English"></a>
+  <a href="README.EN.md"><img src="https://img.shields.io/badge/简体中文-brightgreen.svg" alt="简体中文"></a>
 </p>
 
 A community-maintained LuCI application for managing Tailscale on OpenWrt. This app provides a user-friendly web interface to view Tailscale status and configure its settings directly from LuCI.
