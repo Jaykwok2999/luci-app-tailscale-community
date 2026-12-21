@@ -1,7 +1,7 @@
 # LuCI App for Tailscale (Community)
 
 <p align="center">
-  <img src="https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community/actions/workflows/build.yml/badge.svg" alt="构建状态">
+  <img src="https://github.com/Jaykwok2999/luci-app-tailscale-community/actions/workflows/build.yml/badge.svg" alt="构建状态">
   <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="许可证">
   <img src="https://img.shields.io/badge/OpenWrt-24.10.8-orange.svg" alt="OpenWrt 版本">
 </p>
@@ -10,14 +10,14 @@
   <a href="https://github.com/features/actions">
     <img src="https://img.shields.io/badge/Powered%20by-GitHub%20Actions-blue?logo=github-actions" alt="Powered by GitHub Actions">
   </a>
-  <a href="https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community/issues">
-    <img src="https://img.shields.io/github/issues/Tokisaki-Galaxy/luci-app-tailscale-community" alt="GitHub issues">
+  <a href="https://github.com/Jaykwok2999/luci-app-tailscale-community/issues">
+    <img src="https://img.shields.io/github/issues/Jaykwok2999/luci-app-tailscale-community" alt="GitHub issues">
   </a>
-   <a href="https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community/stargazers">
-    <img src="https://img.shields.io/github/stars/Tokisaki-Galaxy/luci-app-tailscale-community" alt="GitHub stars">
+   <a href="https://github.com/Jaykwok2999/luci-app-tailscale-community/stargazers">
+    <img src="https://img.shields.io/github/stars/Jaykwok2999/luci-app-tailscale-community" alt="GitHub stars">
   </a>
-  <a href="https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community/releases">
-    <img src="https://img.shields.io/github/downloads/Tokisaki-Galaxy/luci-app-tailscale-community/total" alt="GitHub downloads">
+  <a href="https://github.com/Jaykwok2999/luci-app-tailscale-community/releases">
+    <img src="https://img.shields.io/github/downloads/Jaykwok2999/luci-app-tailscale-community/total" alt="GitHub downloads">
   </a>
 </p>
 
@@ -34,7 +34,7 @@ A community-maintained LuCI application for managing Tailscale on OpenWrt. This 
 > [!IMPORTANT]
 > Supported version: OpenWrt 24.10 or later.
 >
-> OpenWrt 23.05 is no longer supported. Its LuCI has no `ui.addTimeLimitedNotification`, and the `tailscale` package in the official feed is 1.58.2, which lacks several `tailscale set` options this app relies on. The last release that works on 23.05 is [v2.2.1](https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community/releases/tag/v2.2.1).
+> OpenWrt 23.05 is no longer supported. Its LuCI has no `ui.addTimeLimitedNotification`, and the `tailscale` package in the official feed is 1.58.2, which lacks several `tailscale set` options this app relies on. The last release that works on 23.05 is [v2.2.1](https://github.com/Jaykwok2999/luci-app-tailscale-community/releases/tag/v2.2.1).
 
 Note: This application uses `ucode` as the backend server. Older versions of OpenWrt primarily support Lua-based backends and cannot run the `ucode` backend logic used by this app.
 
@@ -99,10 +99,10 @@ If you are using an older version of OpenWrt or want to use the latest community
     Run the following commands in the router terminal:
     ```bash
     # Download and add the public key
-    wget https://Tokisaki-Galaxy.github.io/luci-app-tailscale-community/all/key-build.pub -O /tmp/key-build.pub
+    wget https://Jaykwok2999.github.io/luci-app-tailscale-community/all/key-build.pub -O /tmp/key-build.pub
     opkg-key add /tmp/key-build.pub
     # Add the software source
-    echo "src/gz tailscale_community https://Tokisaki-Galaxy.github.io/luci-app-tailscale-community/all" >> /etc/opkg/customfeeds.conf
+    echo "src/gz tailscale_community https://Jaykwok2999.github.io/luci-app-tailscale-community/all" >> /etc/opkg/customfeeds.conf
     # Update the list
     opkg update
     ```
