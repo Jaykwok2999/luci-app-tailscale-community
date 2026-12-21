@@ -1,5 +1,5 @@
 {
-	"admin/vpn/tailscale": {
+	"admin/network/tailscale": {
 		"title": "Tailscale",
 		"order": 90,
 		"action": {
