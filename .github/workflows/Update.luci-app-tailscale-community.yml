@@ -34,12 +34,12 @@ jobs:
     - name: Update.luci-app-tailscale-community
       run: |
 
-        rm -rf ./luci-app-tailscale-community
+        rm -rf ./
         
         
          
         git clone --depth=1 https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community.git ./pass
-        mv ./pass/luci-app-tailscale-community ./luci-app-tailscale-community
+        mv ./pass/ ./
         #sed -i 's/vpn/network/g' luci-app-tailscale-community/root/usr/share/luci/menu.d/luci-app-tailscale-community.json
         rm -rf ./pass
         
