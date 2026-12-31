@@ -144,7 +144,7 @@ jobs:
           VERSION=$(echo "${{ needs.check-version.outputs.version }}" | sed 's/^v//')
           mkdir -p ipk/{usr/{sbin,bin},etc/{config,init.d},CONTROL} output
           install -m 0755 "build/tailscaled-linux-${{ matrix.id }}" ipk/usr/sbin/tailscaled
-          install -m 0755 main/tailscale/files/tailscale_helper ipk/usr/sbin/tailscale_helper
+          # install -m 0755 main/tailscale/files/tailscale_helper ipk/usr/sbin/tailscale_helper
           ln -sf tailscaled ipk/usr/sbin/tailscale
           ln -sf ../sbin/tailscaled ipk/usr/bin/tailscaled
           # ln -sf ../sbin/tailscale ipk/usr/bin/tailscale
