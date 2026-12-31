@@ -2,7 +2,7 @@
 # LuCI App for Tailscale (社区版)
 
 <p align="center">
-  <img src="https://github.com/Jaykwok2999/luci-app-tailscale-community/actions/workflows/build.yml/badge.svg" alt="构建状态">
+  <img src="https://github.com/Jaykwok2999/luci-app-tailscale-community/actions/workflows/Build.yml/badge.svg" alt="构建状态">
   <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="许可证">
   <img src="https://img.shields.io/badge/OpenWrt-24.10.8-orange.svg" alt="OpenWrt 版本">
 </p>
